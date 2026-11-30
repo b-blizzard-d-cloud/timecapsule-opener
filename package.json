@@ -1,0 +1,12 @@
+{
+  "name": "timecapsule-opener",
+  "version": "1.0.0",
+  "private": false,
+  "description": "TimeCapsule (LR7): Lambda that opens due capsules, run by EventBridge Scheduler",
+  "type": "module",
+  "main": "index.mjs",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
