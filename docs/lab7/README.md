@@ -1,4 +1,4 @@
-# timecapsule-opener: отчёт ЛР7 (черновик)
+# timecapsule-opener: заметки к ЛР7
 
 Функция `timecapsule-dev-opener` запускается EventBridge Scheduler раз в минуту и открывает капсулы, время которых наступило.
 Полный отчёт лабораторной работы находится в репозитории `timecapsule`: `docs/lab7/README.md`.
